@@ -1,0 +1,8 @@
+﻿mutant,killed,result
+M1: bỏ mức trần,True,"3 failed, 64 passed in 0.18s"
+M2: sức chứa 0 hợp lệ,True,"1 failed, 66 passed in 0.19s"
+M3: nhận thêm xe khi đầy,True,"2 failed, 65 passed in 0.13s"
+M4: doanh thu bị ghi đè,True,"1 failed, 66 passed in 0.16s"
+M5: nợ 100.000 được vào,True,"1 failed, 66 passed in 0.14s"
+M6: nhận biển chữ thường,True,"3 failed, 64 passed in 0.24s"
+M7: phụ thu mất vé = 0,True,"3 failed, 64 passed in 0.11s"
